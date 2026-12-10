@@ -147,13 +147,11 @@ forecasting and prescriptive scenario modeling.
 **Tools:** Tableau, Microsoft Excel, Business Intelligence
 
 [![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Zeelkumar/financial-transaction-analytics)
-[![Tableau](https://img.shields.io/badge/Tableau-Live_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](YOUR_TABLEAU_URL)
+[![Tableau](https://img.shields.io/badge/Tableau-Live_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)]([![Tableau](https://img.shields.io/badge/Tableau-Live_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](YOUR_TABLEAU_URL)
+)
 
 
-
-
-
-[![Tableau Public](https://img.shields.io/badge/Tableau-Live_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](YOUR_TABLEAU_URL)
+[
 
 ## Live Interactive Dashboard
 
