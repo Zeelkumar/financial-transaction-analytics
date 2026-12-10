@@ -1,0 +1,25 @@
+# macOS files
+.DS_Store
+__MACOSX/
+
+# Original academic datasets
+data/
+*.xlsx
+*.xls
+*.csv
+
+# Tableau files containing embedded data
+*.twbx
+*.hyper
+*.tde
+
+# Original academic submissions
+*.docx
+*.pdf
+
+# Private configuration
+.env
+.env.*
+
+
+
