@@ -151,6 +151,19 @@ forecasting and prescriptive scenario modeling.
 
 
 
+[![Tableau Public](https://img.shields.io/badge/Tableau-Live_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](YOUR_TABLEAU_URL)
+
+## Live Interactive Dashboard
+
+Explore financial transaction trends, customer segmentation,
+forecasting, merchant performance and interactive
+business scenario analysis.
+
+[Launch Tableau Dashboard](https://public.tableau.com/views/PredictiveandPrescriptiveFinanceDashboard/PredictiveandPrescriptiveFinanceDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+
+
+
 
 
 
