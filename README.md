@@ -130,3 +130,28 @@ and analytical results represent the team's work.
 
 
 
+### Financial Transaction Analytics & Business Decision Dashboard
+
+A Tableau-based business intelligence project combining
+financial transaction analysis, customer segmentation,
+forecasting and prescriptive scenario modeling.
+
+**Project highlights:**
+- Analysis of 500 financial transactions
+- Multi-table data modeling using five related tables
+- Interactive financial KPI dashboard
+- Customer segmentation based on age and income
+- Time-series forecasting
+- Parameter-driven what-if scenario analysis
+
+**Tools:** Tableau, Microsoft Excel, Business Intelligence
+
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Zeelkumar/financial-transaction-analytics)
+
+
+
+
+
+
+
+
